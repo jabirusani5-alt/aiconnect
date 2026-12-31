@@ -12,9 +12,9 @@
 
 [Try it live](https://tensorpass.app) · [Open in StackBlitz](https://stackblitz.com/github/tensorpass/aiconnect/tree/main/examples/web-components?file=index.html) · [Docs](https://tensorpass.app/docs) · [AI Wallet for Chrome](https://chromewebstore.google.com/detail/ai-wallet/gkmgamdkmlidbjfmheeghkcjdofdafge) · [AI Wallet for Firefox](https://addons.mozilla.org/en-US/firefox/addon/ai-wallet/) · [TensorPass for iPhone and iPad](https://apps.apple.com/app/tensorpass/id6840627315)
 
-## Try it in one minute###
+## Try it in one minute
 
-Quick Verification Checklist
+Quick Verification Checklist ###
 Before testing or going live, confirm the following:
 - [ ] **AI Wallet** is installed in your browser (Chrome, Firefox, or iOS/iPadOS) and signed in to your AI account.
 - [ ] The AI chat widget loads on your page without console errors.
