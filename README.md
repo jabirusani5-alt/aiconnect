@@ -14,7 +14,7 @@
 
 ## Try it in one minute
 
-Quick Verification Checklist ###
+### Quick Verification Checklist
 Before testing or going live, confirm the following:
 - [ ] **AI Wallet** is installed in your browser (Chrome, Firefox, or iOS/iPadOS) and signed in to your AI account.
 - [ ] The AI chat widget loads on your page without console errors.
